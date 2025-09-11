@@ -24,9 +24,7 @@ body {
 .header {
     background: white;
     box-shadow : 0 2px 15px rgba(255, 215, 0, 0.15);
-    position: sticky;
-    top: 0;
-    z-index: 1000;
+    position: relative;
 }
 /* Page Header */
 .page-header {
